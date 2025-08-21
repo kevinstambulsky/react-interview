@@ -1,0 +1,27 @@
+button {
+  padding: 0.5rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: var(--text);
+}
+
+button:hover:not(:disabled) { opacity: 0.85; }
+button:disabled { cursor: not-allowed; opacity: 0.6; }
+
+/* Variants */
+.save-description-button { background-color: var(--accent); }
+.save-button { background-color: var(--accent); margin-right: 1rem; }
+.edit-button { background-color: var(--primary); margin-right: 1rem; }
+.cancel-button { background-color: var(--muted); }
+.delete-button { background-color: var(--danger); margin-right: 1rem; }
+
+/* Compact action for “Mark as …” */
+.toggle-complete-btn {
+  padding: 0.35rem 0.6rem;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}

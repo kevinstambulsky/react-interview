@@ -1,0 +1,39 @@
+/* Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Global */
+html, body {
+  height: 100%;
+}
+body {
+  font-family: var(--font);
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+}
+
+/* Headings & text */
+h1, h2, h3 {
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+p {
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+/* Optional centered header (if you use it anywhere) */
+.app-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+.app-logo {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+}

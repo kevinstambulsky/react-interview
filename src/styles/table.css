@@ -1,0 +1,53 @@
+/* Table base */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background-color: var(--panel);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow-1);
+}
+table.fixed { table-layout: fixed; }
+
+th, td {
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+th {
+  font-weight: 600;
+  background-color: var(--panel-2);
+}
+
+/* Selection */
+tr.selected { background-color: var(--row-selected); color: #fff; }
+tr.selected:hover { background-color: var(--row-hover-selected); }
+
+/* Column widths */
+.col-checkbox { width: 44px; }
+.col-title    { width: 24%; }
+.col-desc     { width: 38%; }
+.col-complete { width: 12%; text-align: center; }
+.col-actions  { width: 26%; white-space: nowrap; }
+
+/* Row action layout */
+.row-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+
+/* Center the status icon a touch */
+.col-complete span {
+  display: inline-block;
+  transform: translateY(1px);
+}
+
+.ListItemErrorEditingDiv{
+    margin-left: -0.5rem;
+    margin-top: 0.5rem;
+}

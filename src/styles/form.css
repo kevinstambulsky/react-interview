@@ -1,0 +1,36 @@
+/* Inputs */
+input {
+  padding: 0.65rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: var(--input-bg);
+  color: var(--text);
+}
+input::placeholder {
+  color: #aaa;
+}
+input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 5px rgba(76, 209, 55, 0.6);
+}
+
+/* Validation helpers */
+.input-error {
+  border-color: var(--danger) !important;
+  box-shadow: 0 0 4px rgba(232,65,24,.45) !important;
+}
+.error-text {
+  color: var(--danger);
+  font-size: 0.85rem;
+}
+
+.dupTitleError{
+    position: relative;
+    margin-bottom: 0.5rem;
+    top: -9.5px;
+}

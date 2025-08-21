@@ -1,11 +1,20 @@
-import logo from 'assets/logo.png'
+import TodoPage from "./pages/TodoPage";
+import logoUrl from "./assets/logo.png";
 
-function App() {
+export default function App() {
   return (
     <>
-      <image scale={logo} />
-    </>
-  )
-}
+      {/* Navbar with logo */}
+      <header className="navbar">
+        <div className="navbar-left">
+          <img src={logoUrl} alt="Logo" className="logo" />
+          <span className="brand">Todo Manager</span>
+        </div>
+      </header>
 
-export default App
+      <main>
+        <TodoPage />
+      </main>
+    </>
+  );
+}

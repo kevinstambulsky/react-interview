@@ -1,0 +1,32 @@
+:root {
+  /* Palette */
+  --bg: #121212;
+  --text: #f5f6fa;
+  --text-muted: #dcdde1;
+
+  --panel: #1e1e2f;
+  --panel-2: #2a2a3d;
+  --input-bg: #2f2f3f;
+
+  --border: #333;
+  --border-strong: #444;
+
+  --accent: #44bd32;      /* save/add */
+  --primary: #273c75;     /* edit */
+  --muted: #718093;       /* cancel */
+  --danger: #e84118;      /* delete */
+
+  --row-selected: #2d2d44;
+  --row-hover-selected: #37375a;
+
+  --navbar-bg: #151827;
+  --navbar-border: rgba(255,255,255,0.06);
+
+  /* Typography */
+  --font: 'Inter', Arial, Helvetica, sans-serif;
+
+  /* Radius & shadows */
+  --radius: 12px;
+  --shadow-1: 0 2px 6px rgba(0,0,0,0.5);
+  --shadow-2: 0 4px 12px rgba(0,0,0,0.5);
+}
